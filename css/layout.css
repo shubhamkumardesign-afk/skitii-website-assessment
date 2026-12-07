@@ -1,0 +1,20 @@
+/* Header, navigation, footer */
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;min-height:68px}
+.nav{display:flex;align-items:center;gap:28px}
+.nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0}
+.nav a:not(.btn){color:var(--navy);text-decoration:none;font-weight:500;font-size:15px}
+.nav a:not(.btn):hover{color:var(--teal-text)}
+.menu-btn{display:none;width:48px;height:48px;border:0;background:none;cursor:pointer;position:relative}
+.menu-btn span{position:absolute;left:12px;right:12px;height:2px;background:var(--navy);transition:.2s}
+.menu-btn span:first-child{top:19px}.menu-btn span:last-child{top:27px}
+.menu-btn[aria-expanded=true] span:first-child{top:23px;transform:rotate(45deg)}
+.menu-btn[aria-expanded=true] span:last-child{top:23px;transform:rotate(-45deg)}
+
+
+.site-footer{padding:24px 0;font-size:14px;color:var(--slate);border-top:1px solid var(--line)}
+.site-footer p{margin:0}
+
+
+.site-header.scrolled{box-shadow:0 6px 20px -14px rgba(20,44,70,.5)}

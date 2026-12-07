@@ -1,0 +1,22 @@
+/* Hero, How it works heading, contact band */
+/* hero */
+.hero{background:linear-gradient(180deg,#fff 0%,var(--aqua) 100%);padding:56px 0 40px}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--teal-text);margin:0 0 14px}
+h1{font-size:clamp(36px,5.2vw,60px);line-height:1.06;letter-spacing:-.02em;font-weight:600;margin:0 0 20px}
+.lede{font-size:clamp(17px,2vw,20px);color:var(--slate);max-width:34em;margin:0 0 28px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:14px}
+.small{font-size:14px;color:var(--slate);margin:0}
+.hero-photo{margin:0}
+.hero-photo img{border-radius:var(--radius);box-shadow:0 20px 40px -24px rgba(20,44,70,.45)}
+.stat{margin:44px 0 0;padding:20px 24px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);font-size:18px}
+.stat strong{font-size:28px;font-weight:600;margin-right:6px}
+.stat span{display:block;font-size:14px;color:var(--slate);margin-top:4px}
+
+/* how it works */
+.how{padding:80px 0}
+h2{font-size:clamp(28px,3.6vw,40px);line-height:1.12;letter-spacing:-.015em;font-weight:600;margin:0 0 14px}
+.section-lede{font-size:18px;color:var(--slate);max-width:38em;margin:0 0 40px}
+.contact{background:var(--navy);color:#fff;padding:72px 0}
+.contact .section-lede{color:#C9D8E5}
+.contact .small{color:#9FB3C6;margin-top:14px}

@@ -1,0 +1,21 @@
+/* Buttons, step cards, device-kit panel */
+/* buttons: navy text on teal, white on teal fails contrast */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:999px;font:600 16px var(--font);text-decoration:none;border:2px solid transparent;cursor:pointer}
+.btn-primary{background:var(--teal);color:var(--navy)}
+.btn-primary:hover{background:#2bbdb4}
+.btn-ghost{border-color:var(--navy);color:var(--navy);background:transparent}
+.btn-ghost:hover{background:var(--navy);color:#fff}
+
+.steps{list-style:none;padding:0;margin:0 0 56px;display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:16px;align-items:stretch}
+.step{border:1px solid var(--line);border-radius:var(--radius);padding:28px;background:#fff;transition:border-color .3s,box-shadow .3s}
+.step.on{border-color:var(--teal);box-shadow:0 12px 28px -18px rgba(23,169,160,.6)}
+.step .icon{width:56px;height:56px;color:var(--teal-text);background:var(--aqua);border-radius:14px;padding:12px;margin-bottom:18px}
+.step h3{font-size:22px;margin:0 0 6px;font-weight:600}
+.step p{margin:0;color:var(--slate)}
+.arrow{align-self:center;font-size:28px;color:var(--teal-text)}
+.kit{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;background:var(--aqua);border-radius:20px;padding:36px}
+.kit h3{margin:0 0 12px;font-size:22px;font-weight:600}
+.plain{list-style:none;padding:0;margin:0 0 16px}
+.plain li{padding:10px 0;border-bottom:1px solid #cfe7e3;color:var(--slate)}
+.plain strong{color:var(--navy)}
+

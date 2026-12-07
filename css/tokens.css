@@ -1,0 +1,7 @@
+/* Colours, radius and type. Change values here, not in the other files. */
+:root{
+  --navy:#142C46; --teal:#17A9A0; --teal-text:#0B746E; --aqua:#E8F7F5;
+  --slate:#536477; --line:#DCE5EA; --white:#fff;
+  --radius:14px; --wrap:1120px;
+  --font:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+}

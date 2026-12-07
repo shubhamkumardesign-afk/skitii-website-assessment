@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shubhamkumardesign-afk.github.io/skitii-website-assessment/sitemap.xml

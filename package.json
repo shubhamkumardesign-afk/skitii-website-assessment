@@ -1,0 +1,10 @@
+{
+  "name": "skitii-website-assessment",
+  "version": "1.0.0",
+  "description": "Responsive homepage hero and How Skitii Works section for the Mindful Gurukul assessment.",
+  "private": true,
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "license": "UNLICENSED"
+}
